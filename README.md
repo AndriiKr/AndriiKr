@@ -19,4 +19,4 @@ Developer from Ukraine 🇺🇦. I build products with Node.js, make games, and 
 
 ## Get in touch
 
-[Email](mailto:akravchynskyi@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/andrii-kravchynskyi/) · [Email](mailto:akravchynskyi@gmail.com)
