@@ -1,6 +1,6 @@
 # Hi, I'm Andrii 👋
 
-Developer from Ukraine 🇺🇦. I build products with Node.js, make games, and run AI agents as part of how software gets built.
+Developer based in Canada 🇨🇦. I build products with Node.js, make games, and run AI agents as part of how software gets built.
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
